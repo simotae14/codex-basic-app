@@ -398,6 +398,23 @@
         font-size: 14px;
       }
 
+      .example-prompt {
+        display: block;
+        max-width: 560px;
+        margin-top: 20px;
+        padding-left: 14px;
+        border-left: 2px solid rgba(255, 138, 61, 0.55);
+        color: var(--purple-light);
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 12px;
+        line-height: 1.5;
+      }
+
+      .example-prompt::before {
+        color: var(--orange);
+        content: "Try: ";
+      }
+
       .card-tag {
         position: absolute;
         top: 24px;
@@ -607,6 +624,7 @@
             <span class="card-tag">Idea → product</span>
             <h3>Create useful software from a simple description.</h3>
             <p>Websites, features, prototypes, scripts, internal tools, and the architecture behind them.</p>
+            <q class="example-prompt">Build a dashboard for tracking team goals.</q>
           </article>
 
           <article class="capability-card">
@@ -614,6 +632,7 @@
             <span class="card-tag">Debug</span>
             <h3>Find what’s broken.</h3>
             <p>Trace tricky bugs, isolate root causes, and implement fixes that hold up.</p>
+            <q class="example-prompt">Find why checkout fails on mobile.</q>
           </article>
 
           <article class="capability-card">
@@ -621,6 +640,7 @@
             <span class="card-tag">Clarity</span>
             <h3>Make code make sense.</h3>
             <p>Get clear answers about unfamiliar systems, decisions, and tradeoffs.</p>
+            <q class="example-prompt">Explain how authentication works here.</q>
           </article>
 
           <article class="capability-card featured">
@@ -628,6 +648,7 @@
             <span class="card-tag">Quality</span>
             <h3>Turn “it works” into “it’s excellent.”</h3>
             <p>Refactor tangled code, strengthen tests, improve accessibility, and polish the experience.</p>
+            <q class="example-prompt">Refactor this flow and add tests.</q>
           </article>
 
           <article class="capability-card">
@@ -635,6 +656,15 @@
             <span class="card-tag">Explore</span>
             <h3>Compare the options.</h3>
             <p>Investigate tools and approaches, then turn the findings into a grounded recommendation.</p>
+            <q class="example-prompt">Compare the best databases for this app.</q>
+          </article>
+
+          <article class="capability-card featured">
+            <span class="card-index">06 / SHIP</span>
+            <span class="card-tag">Launch</span>
+            <h3>Get it ready for the real world.</h3>
+            <p>Run final checks, resolve release blockers, and prepare a confident path to production.</p>
+            <q class="example-prompt">Prepare this app for production.</q>
           </article>
         </div>
       </section>
